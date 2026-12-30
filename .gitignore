@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+/pnp-lockfile
+yarn.lock
+pnpm-lockfile-lock.yaml
+
+# Distribution
+dist/
+/dist
+
+# Environment
+.env*
+.local/
+
+# Binary / formatted
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+*.out
+
+# Runtime
+*.cache
+*.temporary
